@@ -39,7 +39,7 @@ The "unchanged model" row uses the one-word prompt of the fine-tuning experiment
 ## Installation
 
 ```bash
-git clone <address of this repository>
+git clone https://github.com/0506skysky0506-bot/galaxy-vlm-finetune.git
 cd galaxy-vlm-finetune
 python -m venv .venv
 source .venv/bin/activate

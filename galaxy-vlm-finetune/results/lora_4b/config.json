@@ -1,0 +1,27 @@
+{
+ "epochs": 3,
+ "lr": 0.0001,
+ "batch": 8,
+ "rank": 8,
+ "alpha": 32,
+ "dropout": 0.05,
+ "seed": 0,
+ "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+ "prompt": "This is a JWST NIRCam colour image from the CEERS survey. The image is small (64x64 pixels) and faint.\n\nWhat is the galaxy's morphology in this image? Choose one: disk, peculiar, or spheroid\nAnswer with one word.",
+ "lora_targets": [
+  "q_proj",
+  "k_proj",
+  "v_proj",
+  "o_proj",
+  "gate_proj",
+  "up_proj",
+  "down_proj"
+ ],
+ "trainable_params": 16515072,
+ "total_params": 4454330880,
+ "transformers": "5.22.0",
+ "torch": "2.15.0+cu132",
+ "gpu": "NVIDIA L40S",
+ "n_train": 2630,
+ "n_val": 150
+}

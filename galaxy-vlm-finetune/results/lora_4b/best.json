@@ -1,0 +1,12 @@
+{
+ "best_epoch": 3,
+ "val": {
+  "n": 150,
+  "accuracy": 0.847,
+  "balanced_accuracy": 0.855,
+  "recall_disk": 0.807,
+  "recall_spheroid": 0.919,
+  "recall_peculiar": 0.839,
+  "mean_pw_mass": 0.998
+ }
+}

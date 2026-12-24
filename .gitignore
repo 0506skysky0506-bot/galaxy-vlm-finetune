@@ -1,0 +1,10 @@
+__pycache__/
+.DS_Store
+.venv/
+/runs/
+*.pt
+*.npz
+*.png
+/data/*
+!/data/ceers_split_ids.csv
+slurm-*.out

@@ -74,7 +74,7 @@ Use `--only-n 16 --epochs 1` for a quick check before a full training run.
 
 ## Reproduce the CEERS experiment
 
-**The images are not in this repository.** They are 64x64 RGB cutouts (F277W + F356W + F444W) that were given to us for this project, and we do not have permission to share them. With a folder of them, named `<unique_id>.png`:
+**The images are not in this repository.** They are 64x64 RGB cutouts that were given to us for this project, and we do not have permission to share them. With a folder of them, named `<unique_id>.png`:
 
 ```bash
 python prepare_ceers.py --rgb-dir /path/to/rgb_png        # writes data/ceers.csv
